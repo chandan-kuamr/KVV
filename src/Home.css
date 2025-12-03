@@ -1,0 +1,234 @@
+.coursel{
+    height: 60vh;
+    object-fit: cover;
+}
+.font1{
+    text-align: center;
+    font-size: 38px;
+    font-weight: 1000;
+    background: linear-gradient(to bottom, yellow, red);
+    background-clip: text;         /*  fallback for Firefox */
+  -webkit-background-clip: text;  /* Chrome, Safari, Edge */
+  color: transparent;             /* fallback for Firefox */
+  -webkit-text-fill-color: transparent;
+    margin-top: 20px;
+    
+}
+.font2{
+ color:gray;
+ font-size: 20px;
+ font-weight: 1000;
+ text-align: justify;
+ line-height: 2;
+ margin-top: 30px;
+}
+.font3{
+ color:gray;
+ font-size: 20px;
+ font-weight: 700;
+ text-align: justify;
+ line-height: 2;
+ margin-top: 60px;
+}
+.font4{
+    color:gray;
+ font-size: 20px;
+ font-weight: 1000;
+ text-align: center;
+ margin-top: 60px;
+
+}
+.font5{
+    color:gray;
+  line-height: 2.5;
+ margin-top: 30px;
+}
+.font6{
+    color:gray;
+    margin-top: 20px;
+    font-size: 25px;
+     font-weight: 700;
+     text-align: center;
+}
+
+.font7{
+    padding-left:30px;
+color:gray;
+    margin-top: 20px;
+    font-size: 20px;
+     font-weight: 600;
+     text-align: justify;
+}
+
+.font8{
+    color: white;
+    margin-top: 10px;
+    font-size: 20px;
+     font-weight: 700;
+     text-align: center;
+}
+.footer{
+    text-decoration: none;
+    color: white;
+}
+
+.formStyle{
+    border-radius: 10px;
+    border: white;
+    height: 40px;
+
+}
+.button{
+
+    background-color: blue;
+    border-radius: 10px;
+    border: blue;
+     height: 40px;
+}
+/* home page  css*/
+
+.header{
+
+    background-color: beige;
+    margin-top: 10px;
+    position: relative;
+    height: 20vh;
+}
+
+ /* FAQs */
+
+ .list{
+    color: gray;
+ }
+
+
+
+ /* loginRefister page */
+
+ .button1 {
+  height: 50px;
+  width: 95%;
+  border-radius: 10px;
+  font-size: 15px;
+  color: white;
+  font-weight:500;
+  border: none;
+  cursor: pointer;
+
+  /* 👇 Gradient background */
+  background: linear-gradient(to right, #f0a106, #f54c2a);
+
+  /* Optional: add a little shadow for effect */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+.button2{
+     height: 50px ;
+   width: 95%;
+    border-radius: 10px;
+  color: #060503;
+  font-size:   15px;
+   background-color: white;
+   border: #f0a106 solid 2px;
+
+}
+
+/* Register page  */
+.form1{
+     width:  100%;
+     border-radius: 10px;
+     height: 40px;
+     border: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+.form2{
+     width:  100%;
+     border-radius: 10px;
+   padding: 10px 10px 10px 80px;
+     height: 40px;
+     border: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+.check{
+
+    text-decoration: none;
+}
+ .span{
+    color: gray;
+ }
+ .button3{
+   height: 40px;
+  width: 100%;
+  border-radius: 10px;
+  font-size: 15px;
+  color: white;
+  font-weight:500;
+  border: none;
+  cursor: pointer;
+
+ 
+  background: linear-gradient(to right, #f0a106, #f54c2a);
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+ }
+
+
+ /* login page */
+
+
+ .lform1{
+     width: 400px;
+     height: 50px !important;
+     border-radius: 10px;
+    padding: 10px 10px 10px 80px;
+     height: 40px;
+     border:  black 1px solid;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+.lform1{
+     width: 400px;
+     height: 50px !important;;
+     border-radius: 10px;
+      border:  black 1px solid;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+.lbutton{
+ height: 50px;
+  width: 400px;
+  border-radius: 10px;
+  font-size: 20px;
+  color: white;
+  font-weight:400;
+  border: none;
+  cursor: pointer;
+
+  /* 👇 Gradient background */
+  background: linear-gradient(to right, #f0a106, #f54c2a);
+
+  /* Optional: add a little shadow for effect */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+
+}
+
+
+/* / password page modal */
+
+
+.custom-modal{
+
+     width: 300px;
+     /* height: 100px; */
+
+}
+.error{
+    color: red;
+   
+}
